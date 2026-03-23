@@ -10,7 +10,7 @@
 
 ## 🧠 About Me
 
-- 🎓 2nd Year Computer Science Student
+- 🎓 MCA GENERATIVE AI STUDENT 
 - 🔭 Currently building: **AI Resume Analyzer + Career Assistant**
 - 🌱 Learning: **Agentic AI, LLMs, MLOps**
 - 🎯 Targeting roles in: **Data Science | ML Engineering | AI Engineering | Data Analytics**
